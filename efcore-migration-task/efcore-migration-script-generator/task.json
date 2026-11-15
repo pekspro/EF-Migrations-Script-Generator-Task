@@ -1,7 +1,7 @@
 {
     "id": "acdefe1b-3f7e-474e-b545-5816baa90334",
     "name": "efcore-migration-script-generator-task",
-    "friendlyName": "Entity Framework Core Migrations Script Generator",
+    "friendlyName": "Entity Framework Migration Generator",
     "description": "Tool for projects that use Entity Framework Core Code-First. Generates migration scripts which can be used to update a database (for instance with the task 'Azure SQL Database Deployment').",
     "helpMarkDown": "[More Information](https://github.com/pekspro/EF-Migrations-Script-Generator-Task)",
     "category": "Utility",
