@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS base
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS base
 
 # Dockerfile for development container supporting .NET SDK, Node.js, and VS Code Remote
 ARG NODE_VERSION=24
