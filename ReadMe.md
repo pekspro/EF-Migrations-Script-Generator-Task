@@ -87,15 +87,15 @@ These commands setup environment variables for a scenario where the database
 context is defined in the executable project. These are used for setting input
 values for the script.
 
-    $env:INPUT_PROJECTPATH="C:/Users/msn/source/repos/pekspro/EF-Migrations-Script-Generator-Task/NetCore10.0TestApplication/NetCore10.0TestApplication/NetCore10.0TestApplication.csproj"
+    $env:INPUT_PROJECTPATH="C:/Users/msn/source/repos/pekspro/EF-Migrations-Script-Generator-Task/NetCore11.0TestApplication/NetCore11.0TestApplication/NetCore11.0TestApplication.csproj"
     $env:INPUT_TARGETFOLDER="c:/temp"
     $env:INPUT_DATABASECONTEXTS="FirstDatabaseContext`nSecondDatabaseContext"
 
 These commands setup environment variables for a scenario where the database
 context is defined in a library instead of the executable project:
 
-    $env:INPUT_PROJECTPATH="C:/Users/msn/source/repos/pekspro/EF-Migrations-Script-Generator-Task/NetCore10.0TestApplication/NetCore10.0TestLibrary/NetCore10.0TestLibrary.csproj"
-    $env:INPUT_STARTUPPROJECTPATH="C:/Users/msn/source/repos/pekspro/EF-Migrations-Script-Generator-Task/NetCore10.0TestApplication/NetCore10.0TestApplication/NetCore10.0TestApplication.csproj"
+    $env:INPUT_PROJECTPATH="C:/Users/msn/source/repos/pekspro/EF-Migrations-Script-Generator-Task/NetCore10.0TestApplication/NetCore11.0TestLibrary/NetCore11.0TestLibrary.csproj"
+    $env:INPUT_STARTUPPROJECTPATH="C:/Users/msn/source/repos/pekspro/EF-Migrations-Script-Generator-Task/NetCore11.0TestApplication/NetCore11.0TestApplication/NetCore11.0TestApplication.csproj"
     $env:INPUT_TARGETFOLDER="c:/temp"
     $env:INPUT_DATABASECONTEXTS="LibraryDatabaseContext`nInternalLibraryDatabaseContext"
     $env:INPUT_NOTRANSACTION="true"
@@ -123,11 +123,11 @@ tsc
 Test when the database context is defined in the executable project:
 
 ```bash
-export INPUT_PROJECTPATH="/workspace/NetCore10.0TestApplication/NetCore10.0TestApplication/NetCore10.0TestApplication.csproj"
+export INPUT_PROJECTPATH="/workspace/NetCore11.0TestApplication/NetCore11.0TestApplication/NetCore11.0TestApplication.csproj"
 export INPUT_TARGETFOLDER="/tmp/ef-migrations-output"
 export INPUT_DATABASECONTEXTS=$'FirstDatabaseContext\nSecondDatabaseContext'
 export INPUT_INSTALLDEPENDENCIES=true
-export INPUT_EFTOOLVERSION=$'10.*'
+export INPUT_EFTOOLVERSION=$'11.*'
 
 dotnet restore $INPUT_PROJECTPATH
 
@@ -137,13 +137,13 @@ node index.js
 Test when the database context is defined in a library and a startup project is required:
 
 ```bash
-export INPUT_PROJECTPATH="/workspace/NetCore10.0TestApplication/NetCore10.0TestLibrary/NetCore10.0TestLibrary.csproj"
-export INPUT_STARTUPPROJECTPATH="/workspace/NetCore10.0TestApplication/NetCore10.0TestApplication/NetCore10.0TestApplication.csproj"
+export INPUT_PROJECTPATH="/workspace/NetCore11.0TestApplication/NetCore11.0TestLibrary/NetCore11.0TestLibrary.csproj"
+export INPUT_STARTUPPROJECTPATH="/workspace/NetCore11.0TestApplication/NetCore11.0TestApplication/NetCore11.0TestApplication.csproj"
 export INPUT_TARGETFOLDER="/tmp/ef-migrations-output"
 export INPUT_DATABASECONTEXTS=$'LibraryDatabaseContext\nInternalLibraryDatabaseContext'
 export INPUT_NOTRANSACTION="true"
 export INPUT_INSTALLDEPENDENCIES=true
-export INPUT_EFTOOLVERSION=$'10.*'
+export INPUT_EFTOOLVERSION=$'11.*'
 
 dotnet restore $INPUT_PROJECTPATH
 
@@ -175,6 +175,7 @@ Migration generator tests:
 
 |.NET version | Windows | Linux |
 |-------------|---------|-------|
+| .NET 11     | [![Build Status](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_apis/build/status%2FTest%20Migration%20Windows%20.Net%2011?branchName=master)](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_build/latest?definitionId=60&branchName=master) | [![Build Status](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_apis/build/status%2FTest%20Migration%20Linux%20.Net%2011?branchName=master)](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_build/latest?definitionId=59&branchName=master) |
 | .NET 10     | [![Build Status](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_apis/build/status%2FTest%20Migration%20Windows%20.Net%2010?branchName=master)](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_build/latest?definitionId=60&branchName=master) | [![Build Status](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_apis/build/status%2FTest%20Migration%20Linux%20.Net%2010?branchName=master)](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_build/latest?definitionId=59&branchName=master) |
 | .NET 9      | [![Build Status](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_apis/build/status%2FTest%20Migration%20Windows%20.Net%209?branchName=master)](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_build/latest?definitionId=45&branchName=master) | [![Build Status](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_apis/build/status%2FTest%20Migration%20Linux%20.Net%209?branchName=master)](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_build/latest?definitionId=44&branchName=master) |
 | .NET 8      | [![Build Status](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_apis/build/status%2FTest%20Migration%20Windows%20.Net%208?branchName=master)](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_build/latest?definitionId=47&branchName=master) | [![Build Status](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_apis/build/status%2FTest%20Migration%20Linux%20.Net%208?branchName=master)](https://pekspro.visualstudio.com/EF-Migrations-Script-Generator-Task/_build/latest?definitionId=46&branchName=master) |
