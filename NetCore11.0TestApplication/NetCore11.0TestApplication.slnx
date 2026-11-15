@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NetCore11.0TestApplication/NetCore11.0TestApplication.csproj" />
+  <Project Path="NetCore11.0TestLibrary/NetCore11.0TestLibrary.csproj" />
+</Solution>
