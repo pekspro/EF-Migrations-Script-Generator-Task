@@ -6,9 +6,9 @@ pool:
 
 steps:
 - task: NodeTool@0
-  displayName: 'Use Node 20.x'
+  displayName: 'Use Node 24.x'
   inputs:
-    versionSpec: 20.x
+    versionSpec: 24.x
 
 - task: Npm@1
   displayName: 'npm install'
@@ -22,7 +22,7 @@ steps:
     command: custom
     workingDir: 'efcore-migration-task/efcore-migration-script-generator'
     verbose: false
-    customCommand: 'install typescript@5.6.3 --global-style'
+    customCommand: 'install typescript@7.1.2 --global-style'
 
 - task: Npm@1
   displayName: 'npm install tfx-cli'
@@ -30,7 +30,7 @@ steps:
     command: custom
     workingDir: 'efcore-migration-task/efcore-migration-script-generator'
     verbose: false
-    customCommand: 'install tfx-cli@v0.17.0 --global'
+    customCommand: 'install tfx-cli@0.24.2 --global'
 
 - script: npx tsc
   workingDirectory: 'efcore-migration-task/efcore-migration-script-generator'
